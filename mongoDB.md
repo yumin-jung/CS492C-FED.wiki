@@ -90,3 +90,35 @@ const postSchema = mongoose.Schema({
 | likeUsers | 좋아요한 유저 |
 
 
+## User
+* userSchema
+```
+const userSchema = mongoose.Schema({
+  userID: {
+    type: String,
+    maxlength: 15,
+    required: true,
+  },
+  password: {
+    type: String,
+    required: true,
+  },
+  email: {
+    type: String,
+    required: true,
+  },
+  age: {
+    type: String,
+    required: true,
+  },
+  phoneNum: {
+    type: String,
+    required: true,
+  },
+});
+```
+| data | 설명 |
+| -- | -- |
+| userID |  |
+| password |  |
+
