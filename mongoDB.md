@@ -119,6 +119,10 @@ const userSchema = mongoose.Schema({
 ```
 | data | 설명 |
 | -- | -- |
-| userID |  |
-| password |  |
+| userID | 유저 아이디 |
+| password | 유저 비밀번호 |
+| email | 이메일 |
+| age | 나이 |
+| phoneNum | 휴대폰 번호 |
+
 
