@@ -81,13 +81,12 @@ const postSchema = mongoose.Schema({
 ```
 | data | 설명 |
 | -- | -- |
-| postNO |  |
-| title |  |
-| title |  |
-| title |  |
-| title |  |
-| title |  |
-| title |  |
-| title |  |
+| postNO | 글 번호 |
+| title | 제목 |
+| no_comments | 댓글 개수 |
+| userID | 작성자 ID |
+| created_date | 작성일 |
+| content | 본문 |
+| likeUsers | 좋아요한 유저 |
 
 
