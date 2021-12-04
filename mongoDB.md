@@ -24,3 +24,70 @@ const commentSchema = mongoose.Schema({
 | created_date | 작성일 |
 | postNO | 글 번호 |
 
+## CurrentPosts
+* currentPostSchema
+```
+const currentPostSchema = mongoose.Schema({
+  num_of_total_posts: {
+    type: Number,
+  },
+  current_top_post_num: {
+    type: Number,
+  },
+});
+```
+| data | 설명 |
+| -- | -- |
+| num_of_total_posts | 총 작성글 개수 |
+| current_top_post_num | 가장 높은 글 번호 |
+
+
+## Post
+* postSchema
+```
+const postSchema = mongoose.Schema({
+  postNO: {
+    type: Number,
+    required: true,
+  },
+  title: {
+    type: String,
+    required: true,
+  },
+  no_comments: {
+    type: Number,
+  },
+  likes: {
+    type: Number,
+  },
+  userID: {
+    type: String,
+    maxlength: 50,
+    required: true,
+  },
+  created_date: {
+    type: String,
+  },
+  views: {
+    type: Number,
+  },
+  content: {
+    type: String,
+  },
+  likeUsers: {
+    type: [String],
+  },
+});
+```
+| data | 설명 |
+| -- | -- |
+| postNO |  |
+| title |  |
+| title |  |
+| title |  |
+| title |  |
+| title |  |
+| title |  |
+| title |  |
+
+
