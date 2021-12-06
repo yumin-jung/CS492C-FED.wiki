@@ -6,4 +6,5 @@ Welcome to the CS492C-FED wiki!
 3. [개발 세팅 방법](https://github.com/yuminyumin/CS492C-FED/wiki/%EC%B4%88%EA%B8%B0-%EA%B0%9C%EB%B0%9C-세팅-%EB%B0%A9%EB%B2%95)
 4. [개발 수칙](https://github.com/yuminyumin/CS492C-FED/wiki/%EA%B0%9C%EB%B0%9C-%EC%88%98%EC%B9%99)
 5. [mongoDB (CRUD)](https://github.com/yuminyumin/CS492C-FED/wiki/mongoDB-(CRUD))
+6. [Storybook] (https://github.com/yuminyumin/CS492C-FED/wiki/스토리북-활용)
 
